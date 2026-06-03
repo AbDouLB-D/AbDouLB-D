@@ -78,5 +78,5 @@ Chaque projet contient :
 
 ## 📫 Contact
 
-**Email :** [abdouldaouda45@gmail.com](mailto:abdouldaouda45@gmail.com);
+**Email :** [abdouldaouda45@gmail.com](mailto:abdouldaouda45@gmail.com)
 **Localisation :** Lomé, Togo
